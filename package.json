@@ -1,0 +1,13 @@
+{
+  "name": "cricket-auction-pro",
+  "version": "1.0.0",
+  "description": "Cricket Auction Pro - live multi-device auction web app (single file server, in-memory)",
+  "main": "server.js",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  }
+}

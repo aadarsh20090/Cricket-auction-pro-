@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: cricket-auction-pro
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      # optional: set a PIN so only you can add players / sell / start lots
+      - key: ADMIN_PIN
+        sync: false
